@@ -1,0 +1,189 @@
+RETRIEVAL EVALUATION LOG
+Timestamp: 20260325_141015
+Used dataset: Paragraph chunk
+Chunk size: 1000
+Minimum used chunk size: 100
+Embedding model: hf.co/CompendiumLabs/bge-base-en-v1.5-gguf
+Language model: hf.co/bartowski/Llama-3.2-1B-Instruct-GGUF
+Used Top-k: 10
+====================================================================================================
+
+====================================================================================================
+QUESTION:
+What measurable improvements, expressed in percentage terms, can be achieved through the application of artificial intelligence in energy efficiency, renewable energy management, sustainable energy storage, and resource-efficient industrial systems?
+====================================================================================================
+
+[1] similarity=0.795
+[SOURCE: Can Artificial Intelligence Improve the Energy Efficiency of Manufacturing Companies -Evidence from China-ijerph-19-02091.pdf | PAGE: 4]
+--------------------------------------------------------------------------------
+waste reuse and improve energy efficiency . In addition, artificial intelligence can improve energy
+efficiency by increasing technological efficiency. That is, AI can also shorten the gap between
+businesses and optimal energy efficiency by improving technological efficiency. On the one hand,
+artificial intelligence can improve production efficiency. Manufacturing companies can use
+industrial robots to replace low-skilled production workers . Using intelligent technology for
+production can effectively improve product quality and reduce energy consumption caused
+
+--------------------------------------------------------------------------------
+
+[2] similarity=0.792
+[SOURCE: Can Artificial Intelligence Improve the Energy Efficiency of Manufacturing Companies -Evidence from China-ijerph-19-02091.pdf | PAGE: 13]
+--------------------------------------------------------------------------------
+ty FE YES YES Year FE YES YES cons 0.9644 1.0276 (6.38) (23.43) N 39785 38905 Adj2 R 0.0128 0.0887
+Note a: The values in parentheses are standard errors. indicate that the variable coefficients have
+passed the 1% significance tests, respectively. Note b: The blanks indicate that the relevant
+variables are not included in the model. 5. Discussion The application of AI technologies has had a
+significant impact on the energy sector . The empirical evidence in this paper shows that artificial
+intelligence can significantly improve the energy efficiency of manufacturing enterprises. This
+conclusion is similar to that of Chen et al. . Chen et al. proposed a new algorithm based on
+artificial intelligence technology and an evaluation model using AIEM for energy efficiency and
+conservation prediction. It is concluded that the use of artificial intelligence technology can
+improve energy efficiency and renewable energy use . Furthermore, based on algorithms, Lee et al.
+concluded that artificial i
+
+--------------------------------------------------------------------------------
+
+[3] similarity=0.790
+[SOURCE: Can Artificial Intelligence Improve the Energy Efficiency of Manufacturing Companies -Evidence from China-ijerph-19-02091.pdf | PAGE: 14]
+--------------------------------------------------------------------------------
+Int. J. Environ. Res. Public Health 2022, 19, 2091 14 of 18 different fields . In contrast, we are
+not an algorithm or forecasting study, but based on econometrics, using micro-data of manufacturing
+companies, we have proved the impact of AI on energy efficiency. To the best of our knowledge, the
+paper is one of the few to provide evidence of the impact of AI on energy efficiency through
+econometric methods. We believe that the promotion of artificial intelligence in energy efficiency
+mainly comes from two aspects. First, as a general-purpose technology, artificial intelligence can
+accelerate knowledge learning and creation, increase the R&D and talent investment of manufacturing
+enterprises and promote technological progress of manufacturing enterprises, thereby improving
+energy efficiency. This was also verified in the mechanism inspection. This conclusion is similar to
+the research conclusion of Fisher-Vanden et al. . Technological progress has a significant effect on
+the improvemen
+
+--------------------------------------------------------------------------------
+
+[4] similarity=0.789
+[SOURCE: Can Artificial Intelligence Improve the Energy Efficiency of Manufacturing Companies -Evidence from China-ijerph-19-02091.pdf | PAGE: 5]
+--------------------------------------------------------------------------------
+n the energy supply sector, the application of smart meter data can help to accurately predict the
+consumption of electricity and natural gas so as to better plan and operate the energy supply system
+[55,56]. Huang and Koroteev believe that AI technologies such as neural networks and machine
+learning are more successful in energy and waste management, which can then be used to improve the
+efficiency of electricity, heat and gas in the future. Chen et al. believe that artificial
+intelligence can optimize equipment scheduling and operation, and their proposed AIEM model can
+effectively improve energy efficiency and promote the use of renewable energy. Based on the above
+analysis, we propose the following hypothesis: Hypothesis 1: AI can improve the energy efficiency of
+manufacturing companies. Hypothesis 2: AI can improve corporate energy efficiency by promoting
+technological progress and technical efficiency. 3. Model Design 3.1. The Model Referring to the
+research of Bloom et al. , we
+
+--------------------------------------------------------------------------------
+
+[5] similarity=0.785
+[SOURCE: Can Artificial Intelligence Improve the Energy Efficiency of Manufacturing Companies -Evidence from China-ijerph-19-02091.pdf | PAGE: 5]
+--------------------------------------------------------------------------------
+Int. J. Environ. Res. Public Health 2022, 19, 2091 5 of 18 by repeated production due to substandard
+products . With the help of artificial intelligence technology, such as machine learning, deep
+learning, etc., enterprises can complete the design, production and sales of products faster
+[48,49]. On the other hand, artificial intelligence can improve the efficiency of resource
+allocation. Enterprises use advanced intelligent equipment to make equipment self-perceive, self-
+analyze, and self-decide. This results in real-time feedback and optimization of production
+information, reduces equipment response time, reduces energy waste and significantly improves
+resource allocation efficiency and energy efficiency [50,51]. Artificial intelligence has been
+widely used in various sectors to improve energy efficiency [52,53]. For example, in the
+construction sector, the combination of artificial intelligence and big data can improve the energy
+efficiency of buildings and the comfort of houses . I
+
+--------------------------------------------------------------------------------
+
+[6] similarity=0.785
+[SOURCE: ukoba-et-al-2024-optimizing-renewable-energy-systems-through-artificial-intelligence-review-and-future-prospects.pdf | PAGE: 8]
+--------------------------------------------------------------------------------
+de to RES by AI. One key area where AI has been instrumental is in the maintenance, monitoring,
+operation, and storage of renewable energy sources.34 AI has enabled better management of renewable
+energy generation problems such as upfront costs, geographic limitations, and storage constraints.36
+Additionally, AI has been utilized to optimize energy systems, facilitate smart grid management, and
+support the transition to sustainability.37,38 Additionally, AI is crucial to the production,
+conversion, and distribution of renewable energy, offering intelligent solutions to handle the
+dynamic and complex operations of renewable integrated power systems.39,40 AI technologies like deep
+neural networks and the internet of things (Io T) have been employed to enhance the performance of
+power electronic converters in RES, thereby improving overall system efficiency.41 Furthermore, AI
+has been integrated into probabilistic forecasting of renewable energy using physics-based
+techniques, enabling mor
+
+--------------------------------------------------------------------------------
+
+[7] similarity=0.784
+[SOURCE: Can Artificial Intelligence Improve the Energy Efficiency of Manufacturing Companies -Evidence from China-ijerph-19-02091.pdf | PAGE: 14]
+--------------------------------------------------------------------------------
+t of energy efficiency in Chinese manufacturing enterprises. Artificial intelligence can
+significantly improve the progress of enterprise energy utilization technology by accelerating both
+enterprise knowledge learning and creation and increasing enterprise R&D and talent investment.
+Second, artificial intelligence promotes energy efficiency by improving technical efficiency.
+However, this has not been verified in the mechanism test. We believe that, on the one hand, this
+may be due to the existence of the productivity paradox. Generally speaking, technological progress
+can effectively promote improvements in technical efficiency, but when it comes to computer-related
+technology, this experience is often proved to be wrong. The excessive automation brought about by
+artificial intelligence may restrict the growth of technical efficiency . Excessive intelligence
+will not only directly lead to the reduction of technical efficiency, but may also cause an energy
+“rebound effect” through was
+
+--------------------------------------------------------------------------------
+
+[8] similarity=0.784
+[SOURCE: ukoba-et-al-2024-optimizing-renewable-energy-systems-through-artificial-intelligence-review-and-future-prospects.pdf | PAGE: 8]
+--------------------------------------------------------------------------------
+-assisted systems help in the proactive maintenance of renewable energy infrastructure, ensuring
+optimal performance and longevity.46 Additionally, AI has been instrumental in the data analysis of
+renewable energy materials, reducing production costs, and enhancing material discovery for clean
+energy applications.47 AI technologies have also been applied in energy data management schemes for
+smart Io T devices, contributing to secure and intelligent energy management practices.48 The
+incorporation of AI into RES has resulted in revolutionary shifts, improving operational efficiency,
+enhancing predictive capabilities, and driving advancements in material discovery for clean energy.
+The combination of AI with renewable energy sources holds great promise for achieving sustainable
+and efficient energy systems in the future. In the context of electricity markets, AI has the
+capacity to revolutionize market trading and renewable matchmaking, 3840 Energy & Environment 35
+
+--------------------------------------------------------------------------------
+
+[9] similarity=0.781
+[SOURCE: Sustainable Development - 2024 - Bin Abu Sofian - Machine learning and the renewable energy revolution  Exploring solar and.pdf | PAGE: 3]
+--------------------------------------------------------------------------------
+Artificial intelligence (AI) has emerged as a transformative force in the renewable energy sector,
+potentially revolutionizing solar and wind energy solutions by optimizing production, increasing
+environmental awareness, and enhancing management and distribution (Belu, 2013; Jha et al., 2017).
+AI applications have proven their ability to improve wind farm management, decision-making, and
+offshore wind energy production (Mitchell et al., 2022). As a subset of AI, machine learning has
+been increasingly applied to solar and wind energy systems to optimize their efficacy, lower costs,
+and improve their predictive capabilities. Machine learning techniques can improve the application
+and administration of renewable energy sources, making them more viable options for meeting the
+world's energy needs. In solar energy systems, machine learning algorithms enhance solar panel
+performance, increase energy forecasting, and optimize energy storage systems. For instance,
+machine-learning techniques h
+
+--------------------------------------------------------------------------------
+
+[10] similarity=0.779
+[SOURCE: ukoba-et-al-2024-optimizing-renewable-energy-systems-through-artificial-intelligence-review-and-future-prospects.pdf | PAGE: 10]
+--------------------------------------------------------------------------------
+performance and reliability, and reduced operational costs. As AI technologies advance and become
+more sophisticated, their successful integration into the renewable energy sector is expected to
+further drive innovation and efficiency, accelerating the shift toward an energy future that is more
+resilient and sustainable. AI tools have demonstrated significant potential for enhancing design
+optimization processes, leading to notable improvements in system performance and cost savings.
+Research has shown that integrating AI into design optimization can result in efficiency gains of
+20–30%.57 This enhancement is attributed to AI-driven systems’ ability to reduce equipment
+oversizing and increase energy yield, resulting in cost savings ranging from 10% to 20%.57
+Additionally, automating design processes through AI technologies can improve efficiency by 30–40%,
+thereby reducing project timelines and labor costs.57 Furthermore, the utilization of AI-driven
+automation in installation process
+
+--------------------------------------------------------------------------------
+Enter positions of relevant results. Example: 1,3 (comma-separated, empty if none are relevant)
+Recorded relevant positions: [2, 10]
+
+============================================================
+FINAL RETRIEVAL METRICS
+============================================================
+Number of taken recalls@10: 1
+Recall@10: 1.000
+Precision@10 (only queries w/ ≥1 relevant): 0.200
+Queries counted for Precision: 1 / 1
+Queries evaluated: 1
